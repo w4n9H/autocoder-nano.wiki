@@ -1,7 +1,3 @@
-# 《How to build a coding agent system prompt ?》
-
-
-
 ## 引言（AI Coding Agent System Prompt）
 
 System Prompt（系统提示词）是释放大语言模型（LLM）潜能的关键。一个精心设计的 System Prompt 能够引导模型，使其化身为一个强大的 AI Coding Agent，高效精准地完成复杂的软件开发任务。
